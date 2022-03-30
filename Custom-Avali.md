@@ -1,0 +1,6 @@
+This mod provides a way to also add your own Avali character into the game, by providing it with appropriate textures. If you have a Da'vali VRC Avatar, its textures will be compatible with the mod.
+In order to load your custom Avali into the game, a few files need to be places into the root directory of the mod, at `GameData/AvaliSpaceProgram`.
+First, put your Da'vali textures as .png images. Only the main body, "Feathers2" and eyes textures will be needed. Next, create a configuration file for your Avali. A full example can be downloaded [here](https://drive.google.com/file/d/1f-nNPR8OWzGL3GLU__YJbkD0G5EZ0QwK/view?usp=sharing). You can copy the configuration file from that to start out. Open it in any text editor.
+Most of the fields should be straight-forward, such as name and the texture locations. Note that the texture names do not include the file extension. Available traits are "Pilot", "Engineer" and "Scientist". If you have an emissions layer, you can add the fields "EmissiveMap" and "EmissiveColor" to the block of texture definitions.
+The "Collar" node is optional and can be removed if not wanted.
+After you are done editing the file, launch the game and watch out for any errors during the loading process. Optimally, you will be able to load int o the game, and your Avali will eventually also appear in the Astronaut Complex.
